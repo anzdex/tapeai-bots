@@ -1,0 +1,1 @@
+{"dependencies":{"tapetape-bot":"^0.1.0"},"description":"查交易 — paste a tx hash, get a human-readable status/value/token-transfer summary (BNB Chain, Ethereum, Base, Arbitrum, X Layer).","engines":{"node":">=22.12"},"name":"cha-jiaoyi-tx-checker-bot","private":true,"scripts":{"start":"node bot.mjs","test":"node --test test.mjs"},"type":"module","version":"0.1.0"}

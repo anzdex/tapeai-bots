@@ -1,0 +1,1 @@
+{"dependencies":{"tapetape-bot":"^0.1.0"},"description":"防骗眼 (Scam Eye) — heuristic anti-scam checker bot for TapeAI: suspicious links, messages, addresses, and approvals. Trilingual 中文/English/Indonesia.","engines":{"node":">=22.12"},"name":"tapeai-bot-scam-eye","private":true,"scripts":{"start":"node bot.mjs","test":"node test.mjs"},"type":"module","version":"0.1.0"}
